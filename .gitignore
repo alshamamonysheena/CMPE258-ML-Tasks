@@ -1,0 +1,11 @@
+# Downloaded datasets (large binary files)
+tasks/cnn_lvl5_fashionmnist/data/
+
+# Generated output files (plots, model checkpoints, metrics)
+tasks/*/outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
